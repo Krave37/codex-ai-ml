@@ -1,0 +1,4 @@
+resnet epoch 1  train loss 0.057 acc 0.98  val loss 0.027 acc 0.99   50 s  saved
+resnet epoch 2  train loss 0.022 acc 0.992  val loss 0.027 acc 0.99   45 s
+resnet epoch 3  train loss 0.014 acc 0.996  val loss 0.028 acc 0.989   45 s
+resnet test: accuracy 0.99  precision 0.9912  recall 0.9888  f1 0.99

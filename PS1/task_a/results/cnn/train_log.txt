@@ -1,0 +1,16 @@
+cnn epoch 1  train loss 0.6 acc 0.673  val loss 0.739 acc 0.592   21 s  saved
+cnn epoch 2  train loss 0.52 acc 0.744  val loss 0.499 acc 0.762   15 s  saved
+cnn epoch 3  train loss 0.458 acc 0.788  val loss 0.599 acc 0.701   15 s
+cnn epoch 4  train loss 0.408 acc 0.817  val loss 0.364 acc 0.839   15 s  saved
+cnn epoch 5  train loss 0.369 acc 0.837  val loss 0.661 acc 0.702   16 s
+cnn epoch 6  train loss 0.327 acc 0.86  val loss 0.688 acc 0.715   15 s
+cnn epoch 7  train loss 0.304 acc 0.87  val loss 0.617 acc 0.73   15 s
+cnn epoch 8  train loss 0.279 acc 0.883  val loss 0.473 acc 0.768   15 s
+cnn epoch 9  train loss 0.257 acc 0.894  val loss 0.229 acc 0.9   15 s  saved
+cnn epoch 10  train loss 0.25 acc 0.896  val loss 0.24 acc 0.903   737 s  saved
+cnn epoch 11  train loss 0.235 acc 0.901  val loss 0.307 acc 0.876   19 s
+cnn epoch 12  train loss 0.214 acc 0.912  val loss 0.344 acc 0.853   14 s
+cnn epoch 13  train loss 0.2 acc 0.919  val loss 0.262 acc 0.888   14 s
+cnn epoch 14  train loss 0.194 acc 0.922  val loss 0.455 acc 0.821   13 s
+cnn epoch 15  train loss 0.188 acc 0.923  val loss 0.203 acc 0.916   13 s  saved
+cnn test: accuracy 0.912  precision 0.9432  recall 0.8768  f1 0.9088

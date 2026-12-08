@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# datasets live outside the repo, in ~/ml-projects/data
+data/
+
+# trained model weights (large; keep them out of git)
+*.pt
+*.pth
+
+# saved NumPy arrays (PCA scores, labels): large, and the scripts regenerate them
+*.npy
+
+# virtual environment
+.venv/
